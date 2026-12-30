@@ -1,5 +1,7 @@
 # 🚴 Cycling Results Bot
 
+> ⚠️ **This project no longer works.** It used the `procyclingstats` library to get the race results, and that library has been removed. The automatic runs have been turned off.
+
 Telegram bot that sends daily stage race results. Configurable for any multi-stage race on Procyclingstats (Tour de France, La Vuelta, Giro d'Italia, etc.).
 
 **Switch races directly from Telegram** — no code changes, no GitHub UI, just send a command.

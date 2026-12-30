@@ -1,9 +1,10 @@
 name: Cycling Race Daily Results
 
 on:
-  schedule:
-    # 6pm CEST (Spain summer time) = 16:00 UTC
-    - cron: '0 16 * * *'
+  # Disabled: the procyclingstats library was removed, so the bot no longer works
+  # schedule:
+  #   # 6pm CEST (Spain summer time) = 16:00 UTC
+  #   - cron: '0 16 * * *'
   workflow_dispatch: # Allow manual trigger
 
 # Prevent concurrent runs from causing git push conflicts

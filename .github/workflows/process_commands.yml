@@ -1,9 +1,10 @@
 name: Process Telegram Commands
 
 on:
+  # Disabled: the procyclingstats library was removed, so the bot no longer works
   # Triggered by the Cloudflare Worker webhook relay when a Telegram message arrives
-  repository_dispatch:
-    types: [telegram-command]
+  # repository_dispatch:
+  #   types: [telegram-command]
   # Also available for manual triggering from the GitHub Actions UI
   workflow_dispatch:
 
